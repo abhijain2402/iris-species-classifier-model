@@ -1,0 +1,9 @@
+# Install with: pip install -r requirements.txt
+pandas>=1.5
+numpy>=1.24
+scikit-learn>=1.1
+matplotlib>=3.5
+seaborn>=0.12
+jupyterlab>=3.6
+notebook>=6.5
+ipykernel
